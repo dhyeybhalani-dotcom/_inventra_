@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Dashboard - Inventra</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <a href="index.html" class="logo" style="text-decoration: none; color: inherit;">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16zM12 22.75l-9-5.19V8.44l9 5.19v9.12zM3 7.25l9-5.19 9 5.19-9 5.19-9-5.19zM21 17.56l-9 5.19v-9.12l9-5.19v9.12z"/>
+            </svg>
+            IMS
+        </a>
+
+        <nav class="sidebar-nav">
+            <a href="#" class="nav-item active">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                Dashboard
+            </a>
+
+            <div class="nav-section">Inventory</div>
+            <a href="#" class="nav-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+                Products
+            </a>
+
+            <div class="nav-section">Operations</div>
+            <a href="#" class="nav-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                Receipts
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+                Delivery Orders
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="20" x2="21" y2="3"></line><polyline points="21 16 21 21 16 21"></polyline><line x1="15" y1="15" x2="21" y2="21"></line><line x1="4" y1="4" x2="9" y2="9"></line></svg>
+                Internal Transfers
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.5 2v6h-6M2.13 15.57a9 9 0 1 0 3.84-10.58L2 8"></path></svg>
+                Inventory Adjustment
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                Move History
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                Settings
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
+                Warehouse
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="#" class="nav-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                My Profile
+            </a>
+            <a href="#" class="nav-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+                Logout
+            </a>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="top-bar">
+            <div class="top-bar-left">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </div>
+            <div class="top-bar-right">
+                <div class="search-bar">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <input type="text" placeholder="Search documents...">
+                </div>
+                <div class="notification-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                    <span class="badge">3</span>
+                </div>
+                <img src="https://i.pravatar.cc/150?img=11" alt="User Avatar" class="avatar">
+            </div>
+        </header>
+
+        <div class="content-wrapper">
+            
+            <div class="page-header">
+                <h2>Inventory Dashboard</h2>
+                <div class="alert-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                    3 new low stock alerts
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card primary-stat">
+                    <div class="stat-title">Total Products in Stock</div>
+                    <div class="stat-value">32,500</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-title">Low Stock Items <span style="color:#e67e22">(150)</span></div>
+                    <div class="stat-value">150 <span style="font-size: 0.9rem; color: #666; font-weight: 500;">/ Out of Stock <span style="color:#c0392b">(12)</span></span></div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-title">Pending Receipts</div>
+                    <div class="stat-value">8</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-title">Pending Deliveries</div>
+                    <div class="stat-value">14</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-title">Scheduled Internal Transfers</div>
+                    <div class="stat-value">20</div>
+                </div>
+            </div>
+
+            <div class="filters-row">
+                <div class="filter-group">
+                    <label>Document Type</label>
+                    <select><option>All</option></select>
+                </div>
+                <div class="filter-group">
+                    <label>Status</label>
+                    <select><option>Ready</option></select>
+                </div>
+                <div class="filter-group">
+                    <label>Warehouse</label>
+                    <select><option>Main Store</option></select>
+                </div>
+                <div class="filter-group">
+                    <label>Product Category</label>
+                    <select><option>Steel Components</option></select>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <div class="table-header">
+                    <h3>Recent Activity Log</h3>
+                    <button class="btn-filter">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon></svg>
+                        Filter All
+                    </button>
+                </div>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Document</th>
+                            <th>Type</th>
+                            <th>Source</th>
+                            <th>Destination</th>
+                            <th style="text-align: right;">Quantity</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>03/03/2024</td>
+                            <td>BAC#1000.101</td>
+                            <td>Receipt</td>
+                            <td>Main Store</td>
+                            <td>Main Store</td>
+                            <td align="right">32,500</td>
+                            <td><span class="status-badge status-draft">Draft</span></td>
+                        </tr>
+                        <tr>
+                            <td>09/03/2024</td>
+                            <td>BRC#4000.102</td>
+                            <td>Delivery</td>
+                            <td>Main Store</td>
+                            <td>Main Store</td>
+                            <td align="right">150</td>
+                            <td><span class="status-badge status-waiting">Waiting</span></td>
+                        </tr>
+                        <tr>
+                            <td>09/03/2024</td>
+                            <td>BAC#10A0.103</td>
+                            <td>Transfer</td>
+                            <td>Main Store</td>
+                            <td>Main Store</td>
+                            <td align="right">20</td>
+                            <td><span class="status-badge status-ready">Ready</span></td>
+                        </tr>
+                        <tr>
+                            <td>09/03/2024</td>
+                            <td>BRC#4000.104</td>
+                            <td>Transfer</td>
+                            <td>Main Store</td>
+                            <td>Main Store</td>
+                            <td align="right">0</td>
+                            <td><span class="status-badge status-canceled">Canceled</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <h3>Weekly Stock Movement Trends</h3>
+                    <div class="chart-mockup line-chart">
+                        <svg viewBox="0 0 500 150" preserveAspectRatio="none">
+                            <path d="M0,130 L100,110 L200,120 L300,40 L400,90 L500,60" fill="none" stroke="#396a99" stroke-width="3"/>
+                            <path d="M0,130 L100,110 L200,120 L300,40 L400,90 L500,60 L500,150 L0,150 Z" fill="#396a99" opacity="0.1"/>
+                            <line x1="0" y1="30" x2="500" y2="30" stroke="#eaeaea" stroke-width="1"/>
+                            <line x1="0" y1="70" x2="500" y2="70" stroke="#eaeaea" stroke-width="1"/>
+                            <line x1="0" y1="110" x2="500" y2="110" stroke="#eaeaea" stroke-width="1"/>
+                            <text x="5" y="35" font-size="10" fill="#888">800</text>
+                            <text x="5" y="75" font-size="10" fill="#888">600</text>
+                            <text x="5" y="115" font-size="10" fill="#888">400</text>
+                            
+                            <circle cx="0" cy="130" r="3" fill="#396a99"/>
+                            <circle cx="100" cy="110" r="3" fill="#396a99"/>
+                            <circle cx="200" cy="120" r="3" fill="#396a99"/>
+                            <circle cx="300" cy="40" r="3" fill="#396a99"/>
+                            <circle cx="400" cy="90" r="3" fill="#396a99"/>
+                            <circle cx="500" cy="60" r="3" fill="#396a99"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Stock Distribution by Category</h3>
+                    <div class="chart-mockup">
+                        <div class="donut-chart-viz"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div> <footer class="dash-footer">
+            © 2024 IMS Solutions - All rights reserved.
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
